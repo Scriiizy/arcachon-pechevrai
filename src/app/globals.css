@@ -1,0 +1,7 @@
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#05111a;--surf1:#0b1e2e;--surf2:#112436;--surf3:#1a3248;
+  --accent:#00d4ff;--accent2:#00ffb3;--text:#c8e0ef;--muted:#4e7a99;
+  --warn:#f0b429;--danger:#ff4d6d;--border:rgba(0,180,255,0.1);
+}
+body{background:var(--bg);color:var(--text);font-family:sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased;}

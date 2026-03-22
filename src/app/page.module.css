@@ -1,0 +1,117 @@
+.main{max-width:520px;margin:0 auto;padding:16px 14px 60px;}
+
+/* HEADER */
+.header{margin-bottom:20px;}
+.headerTop{display:flex;align-items:center;justify-content:space-between;}
+.logo{font-size:1.8rem;font-weight:900;color:#fff;letter-spacing:-1px;line-height:1;}
+.logo span{color:#00d4ff;}
+.logoSub{font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:#4e7a99;margin-top:2px;}
+.refreshBtn{background:#0b1e2e;border:1px solid rgba(0,180,255,0.1);color:#4e7a99;padding:7px 12px;border-radius:8px;font-size:0.8rem;cursor:pointer;transition:all 0.2s;}
+.refreshBtn:hover{color:#00d4ff;border-color:#00d4ff;}
+.lastUpdate{font-size:0.62rem;color:#4e7a99;margin-top:4px;}
+
+/* ALERTES */
+.alertsBanner{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;}
+.alert{padding:10px 14px;border-radius:10px;font-size:0.78rem;font-weight:600;}
+.alert_danger{background:rgba(255,77,109,0.15);color:#ff4d6d;border:1px solid rgba(255,77,109,0.3);}
+.alert_warning{background:rgba(240,180,41,0.12);color:#f0b429;border:1px solid rgba(240,180,41,0.25);}
+.alert_good{background:rgba(0,255,179,0.1);color:#00ffb3;border:1px solid rgba(0,255,179,0.25);}
+.alert_info{background:rgba(0,212,255,0.1);color:#00d4ff;border:1px solid rgba(0,212,255,0.2);}
+
+/* BANNER */
+.banner{background:linear-gradient(135deg,#0b1e2e,#112436);border:1px solid rgba(0,180,255,0.1);border-radius:16px;padding:16px 18px;margin-bottom:12px;}
+.bannerLabel{font-size:0.6rem;letter-spacing:3px;text-transform:uppercase;color:#4e7a99;margin-bottom:6px;}
+.bannerSpot{font-size:1.8rem;font-weight:900;line-height:1;letter-spacing:-1px;}
+.bannerScore{font-size:0.75rem;margin-top:4px;}
+.statRow{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;}
+.statPill{background:#1a3248;border-radius:10px;padding:7px 10px;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:52px;}
+.statVal{font-size:0.95rem;font-weight:800;color:#fff;line-height:1;}
+.statLbl{font-size:0.55rem;letter-spacing:1px;text-transform:uppercase;color:#4e7a99;}
+
+/* COND CARD */
+.condCard{background:#0b1e2e;border:1px solid rgba(0,180,255,0.1);border-radius:14px;padding:16px;margin-bottom:12px;}
+.condTitle{font-size:0.62rem;letter-spacing:3px;text-transform:uppercase;color:#00d4ff;margin-bottom:12px;}
+
+/* LUNE / SOLEIL */
+.moonRow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;}
+.moonLabel{font-size:0.85rem;color:#fff;font-weight:600;}
+.sunInfo{font-size:0.75rem;color:#f0b429;}
+
+/* PRÉVISIONS 3 JOURS */
+.forecastCard{margin-top:4px;}
+.sunRow{display:flex;gap:16px;margin-bottom:10px;font-size:0.72rem;color:#f0b429;}
+.forecastRow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+.forecastDay{background:#112436;border-radius:10px;padding:10px 8px;display:flex;flex-direction:column;align-items:center;gap:3px;}
+.fdDay{font-size:0.7rem;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:1px;}
+.fdIcon{font-size:1.4rem;}
+.fdLabel{font-size:0.6rem;color:#4e7a99;text-align:center;}
+.fdTemp{font-size:0.72rem;color:#f0b429;font-weight:700;}
+.fdPrecip{font-size:0.62rem;color:#00d4ff;}
+.fdWind{font-size:0.62rem;color:#4e7a99;}
+
+/* VENT */
+.windMain{display:flex;align-items:center;gap:16px;}
+.windArrowWrap{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:48px;}
+.windArrow{font-size:2rem;transition:transform 0.5s;}
+.windInfo{display:flex;flex-direction:column;gap:3px;}
+.windForce{font-size:1.05rem;font-weight:800;color:#fff;}
+.windDir2{font-size:0.8rem;color:var(--text);}
+.windMs{font-size:0.7rem;color:#4e7a99;}
+.windForecastTitle{font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:#4e7a99;}
+.windForecastRow{display:flex;gap:4px;overflow-x:auto;padding-bottom:4px;margin-top:8px;}
+.windForecastItem{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:42px;background:#112436;border-radius:8px;padding:6px 4px;}
+.wfHour{font-size:0.6rem;color:#4e7a99;}
+.wfDir{font-size:0.75rem;font-weight:700;color:var(--text);}
+.wfEmoji{font-size:0.9rem;}
+.wfDesc{font-size:0.58rem;color:#4e7a99;text-align:center;}
+
+/* MARÉE GRAPHIQUE */
+.tideGraph{margin-top:4px;}
+.tideGraphSvg{width:100%;height:130px;display:block;overflow:visible;}
+.tideXAxis{position:relative;height:18px;margin-top:2px;}
+.tideXAxis span{position:absolute;transform:translateX(-50%);font-size:0.6rem;color:#4e7a99;}
+.tideEvents{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:6px;margin:10px 0 6px;}
+.tideEvent{background:#112436;border-radius:10px;padding:8px 10px;border-left:3px solid;}
+.tideEventType{font-size:0.65rem;font-weight:700;margin-bottom:2px;}
+.tideEventTime{font-size:1rem;font-weight:800;color:#fff;}
+.tideEventHt{font-size:0.68rem;color:#4e7a99;}
+.tideNow{font-size:0.72rem;color:var(--text);padding:8px 10px;background:rgba(0,212,255,0.07);border-radius:8px;border:1px solid rgba(0,212,255,0.15);}
+.tideNow strong{color:#00ffb3;}
+
+/* SPOTS */
+.spotsTitle{font-size:0.62rem;letter-spacing:3px;text-transform:uppercase;color:#00ffb3;margin:16px 0 10px;}
+.spotCard{background:#0b1e2e;border:1px solid rgba(0,180,255,0.1);border-radius:14px;padding:14px;margin-bottom:10px;cursor:pointer;transition:border-color 0.2s;}
+.spotCard:hover{border-color:rgba(0,200,255,0.25);}
+.spotTop{border-color:#00ffb3!important;background:linear-gradient(135deg,#0c201a,#0b1e2e)!important;}
+.scRow{display:flex;align-items:center;gap:8px;}
+.scRank{font-size:1.4rem;font-weight:900;min-width:24px;}
+.scIcon{font-size:1.3rem;}
+.scMeta{flex:1;}
+.scName{font-size:1rem;font-weight:800;color:#fff;}
+.scSub{font-size:0.62rem;color:#4e7a99;margin-top:1px;}
+.scWeather{font-size:1.3rem;}
+.scChevron{font-size:1.2rem;color:#4e7a99;transition:transform 0.2s;margin-left:2px;}
+.scChevronOpen{transform:rotate(90deg);}
+.scBody{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,180,255,0.1);display:flex;flex-direction:column;gap:8px;}
+.scWarn{font-size:0.72rem;color:#ff4d6d;background:rgba(255,77,109,0.1);border-radius:6px;padding:5px 8px;}
+.scFond{font-size:0.75rem;color:var(--text);}
+.scSpecies{font-size:0.75rem;color:#00ffb3;}
+.scTags{display:flex;flex-wrap:wrap;gap:5px;}
+.tagG{font-size:0.65rem;padding:3px 8px;border-radius:6px;background:rgba(0,255,179,0.1);color:#00ffb3;border:1px solid rgba(0,255,179,0.2);}
+.tagW{font-size:0.65rem;padding:3px 8px;border-radius:6px;background:rgba(240,180,41,0.1);color:#f0b429;border:1px solid rgba(240,180,41,0.2);}
+.scConseil{font-size:0.75rem;color:var(--text);line-height:1.5;background:#112436;border-radius:8px;padding:8px 10px;}
+.scTidal{font-size:0.68rem;color:#4e7a99;line-height:1.5;}
+
+/* MÉTÉO PAR SPOT */
+.spotMeteoGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:6px;}
+.spotMeteoItem{background:#112436;border-radius:8px;padding:7px;display:flex;flex-direction:column;align-items:center;gap:2px;}
+.smiIcon{font-size:1.2rem;}
+.smiLabel{font-size:0.62rem;color:#c8e0ef;text-align:center;}
+
+/* LOADING / ERROR */
+.loadingWrap{display:flex;flex-direction:column;align-items:center;justify-content:center;height:60vh;gap:16px;}
+.loadingIco{font-size:2.5rem;animation:spin 2s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loadingTxt{font-size:0.72rem;letter-spacing:2px;text-transform:uppercase;color:#4e7a99;}
+.errorBox{background:rgba(255,77,109,0.1);border:1px solid rgba(255,77,109,0.3);border-radius:12px;padding:16px;text-align:center;font-size:0.8rem;color:#ff4d6d;display:flex;flex-direction:column;gap:10px;align-items:center;}
+.retryBtn{background:#112436;border:1px solid rgba(0,180,255,0.1);color:var(--text);padding:8px 16px;border-radius:8px;cursor:pointer;}
